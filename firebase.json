@@ -1,0 +1,22 @@
+{
+  "functions": [
+    {
+      "source": "functions",
+      "runtime": "python310"
+    }
+  ],
+  "hosting": {
+    "site": "functestingnikolaos",
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "/api/nikolaos",
+        "function": {
+          "functionId": "nikolaos",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}
